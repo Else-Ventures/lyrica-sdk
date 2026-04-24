@@ -1,0 +1,32 @@
+{
+  "name": "@else-ventures/market-signals",
+  "version": "0.1.0",
+  "description": "Polymarket market metadata fetch + normalization for bots and agents",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "example": "tsx examples/fetch-market.ts"
+  },
+  "keywords": [
+    "openclaw",
+    "ai-agents",
+    "polymarket",
+    "prediction-markets",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "zod": "^3.24.3"
+  }
+}
